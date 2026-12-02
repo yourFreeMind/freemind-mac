@@ -1,6 +1,6 @@
 {
-  "latest": 18,
+  "latest": 19,
   "download": "https://github.com/yourFreeMind/freemind-mac/releases/latest",
-  "note": "Neu in Version 18: Premium kaufen mit E-Mail-Bestätigung per Code, und im Menü steht jetzt „Abo kündigen …“.",
+  "note": "Neu in Version 19: eigenes App-Symbol, und „Verträge hier kündigen …“ funktioniert jetzt ohne Code. Alte FreeMind beenden und beim Ersetzen in „Programme“ „Ersetzen“ wählen.",
   "legalVersion": 2
 }
