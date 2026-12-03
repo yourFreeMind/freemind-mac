@@ -1,6 +1,6 @@
 {
   "latest": 21,
-  "download": "https://github.com/yourFreeMind/freemind-mac/releases/latest",
-  "note": "Neu in Version 19: eigenes App-Symbol, und „Verträge hier kündigen …“ funktioniert jetzt ohne Code. Alte FreeMind beenden und beim Ersetzen in „Programme“ „Ersetzen“ wählen.",
+  "download": "https://github.com/yourFreeMind/freemind-mac/releases/latest/download/FreeMind-Mac.zip",
+  "note": "FreeMind aktualisiert sich jetzt selbst. Kein Verschieben in Programme mehr nötig.",
   "legalVersion": 2
 }
